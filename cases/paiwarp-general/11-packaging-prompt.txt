@@ -1,0 +1,1 @@
+One final packaging fix: examples/README.md links python-cli/case.md but that file is missing. Please add the portable standalone Python scenario, remove the duplicate THIRD-PARTY-NOTICES.md package files entry, update final verification evidence after your latest changes, and finish this Creator turn. I will perform the two desktop acceptance runs next.

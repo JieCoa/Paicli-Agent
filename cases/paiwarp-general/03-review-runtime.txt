@@ -1,0 +1,4 @@
+独立审查 lib/terminal_host.py 草稿：input 的 send_input 返回 None，不能传给 settle；录屏页不能把 replies 再发给 PTY，设备应答只允许主屏发送；lastExitCode 要在新命令前失效并用新序号确认完成，连续两次 0 不能复用旧结果；异常路径也必须关闭 PTY 整棵进程树，当前 main 异常只 cleanup 浏览器不够。请修正并增加实际测试。
+另一个阻塞通信的问题：reply(ident,payload) 用 {"id": ident, **payload}，而 state() 本身含 id=终端编号，会覆盖 JSON 协议请求 id，宿主会等不到对应回复。请求 id 和 terminal id 必须分开命名，测试不能只打印输出，必须按请求 id 真正配对。
+
+测试程序本身也有两个可能的卡住点：TextIOWrapper.readline 配合 select 会漏掉 Python 用户态缓冲里已有的下一条回复，建议 stdout 用二进制 os.read 自己分行；测试 exit 7 应等 kind=exit，再主动 close 并等 closed（当前运行器退出 shell 后仍保留观察循环）。Driver.close 不要直接 kill 宿主后无限 stderr.read，那可能留下继承管道的浏览器；用有界 communicate 和正常关闭，核对本轮子进程退出。

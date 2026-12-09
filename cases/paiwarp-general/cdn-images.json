@@ -1,0 +1,56 @@
+[
+  {
+    "file": "cases/paiwarp-general/screenshots/04-independent-install.jpg",
+    "url": "https://cdn.paicoding.com/stutymore/paiwarp-general-install-20261111-20261111121606-15369dae.jpg",
+    "sha256": "355c9a10aa288717e17978cfa08210b0b967bc6220d77da972d5cdf70fdbf476",
+    "verified": true
+  },
+  {
+    "file": "cases/paiwarp-general/screenshots/05-chapter3-live.jpg",
+    "url": "https://cdn.paicoding.com/stutymore/paiwarp-general-chapter3-live-20261111-20261111121835-aa95f794.jpg",
+    "sha256": "31adfe24bb21481484946ce3c3a01f0c75ce7dedc9509f7f823bdc59c36d95ac",
+    "verified": true
+  },
+  {
+    "file": "cases/paiwarp-general/chapter-three-memory-20261111-1215/screenshots/07-conflict-replaced-failure.png",
+    "url": "https://cdn.paicoding.com/stutymore/paiwarp-general-memory-conflict-20261111-20261111121837-6eb9a45b.png",
+    "sha256": "63d5cfffa73221eee660935880a8671caf6a268040c72e3320a3026af21bf443",
+    "verified": true
+  },
+  {
+    "file": "cases/paiwarp-general/screenshots/09-creator-persistence-fix.jpg",
+    "url": "https://cdn.paicoding.com/stutymore/paiwarp-general-creator-fix-20261111-20261111123141-e48f814c.jpg",
+    "sha256": "24f759f58a17fad1b957c8ccd99a38e04a1555ba5b0743201f9cd353a4fe73f1",
+    "verified": true
+  },
+  {
+    "file": "cases/paiwarp-general/screenshots/10-assets-after-restart.jpg",
+    "url": "https://cdn.paicoding.com/stutymore/paiwarp-general-assets-20261111-20261111123142-f2dd8e38.jpg",
+    "sha256": "6f1d2f9ebfb033571f481ccc8fa8a3919e04eb3aa3cca75051c2da3e7d0e3839",
+    "verified": true
+  },
+  {
+    "file": "cases/paiwarp-general/screenshots/11-python-takeover.jpg",
+    "url": "https://cdn.paicoding.com/stutymore/paiwarp-general-takeover-20261111-20261111123142-33dad1f1.jpg",
+    "sha256": "d20d7de4fff25b468a4a9eb4f11e9fcf96de778c761d9d97f21bacd23ac4bff7",
+    "verified": true
+  },
+  {
+    "file": "cases/paiwarp-general/screenshots/12-python-live.jpg",
+    "url": "https://cdn.paicoding.com/stutymore/paiwarp-general-python-live-20261111-20261111123343-df563d87.jpg",
+    "sha256": "9d651887d456f7016ac7d55f27c21ed6520022b1a89ee044dee69317476c0119",
+    "verified": true
+  },
+  {
+    "file": "cases/paiwarp-general/screenshots/13-python-assets.jpg",
+    "url": "https://cdn.paicoding.com/stutymore/paiwarp-general-python-assets-20261111-20261111123631-ea507a44.jpg",
+    "sha256": "2a21fd494c70555eabc6cdef9b31db0121714a7c48225895c50ae14d4dff7c6c",
+    "verified": true
+  },
+  {
+    "file": "cases/paiwarp-general/screenshots/14-python-video-playback.jpg",
+    "url": "https://cdn.paicoding.com/stutymore/paiwarp-general-python-video-20261111-20261111123632-87bb20b6.jpg",
+    "sha256": "f4aadfb2c10c1e6fad53fa91c658005147e35466a1171cef3a1e56b980be3f95",
+    "verified": true
+  }
+]

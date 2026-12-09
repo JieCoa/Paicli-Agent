@@ -1,0 +1,41 @@
+{
+  "chapter": 1,
+  "status": "passed",
+  "workspace": "/Users/itwanger/Documents/GitHub/paicli",
+  "run": "2026-11-10T05-29-28-878Z-a5aa6ee0",
+  "started": "2026-11-10T13:29:28.982683+08:00",
+  "article": "docs/articles/build-agent-from-scratch.md",
+  "tools": {
+    "mvn": "/Users/itwanger/.jenv/shims/mvn",
+    "java": "/Users/itwanger/.jenv/shims/java",
+    "ffmpeg": "/opt/homebrew/bin/ffmpeg"
+  },
+  "revision": "6c5548d0e49593d94f814cac6c5be7b6293116d4",
+  "shellPid": 85511,
+  "buildExit": 0,
+  "editTools": [
+    "read_file",
+    "edit_file",
+    "read_file",
+    "execute_command"
+  ],
+  "commands": [
+    "cd demo && ls -la && rm -rf target/classes && mkdir -p target/classes && javac -d target/classes src/main/java/com/example/Hello.java && java -cp target/classes com.example.Hello",
+    "cd demo && mkdir -p target/classes && javac -d target/classes src/main/java/com/example/Hello.java && java -cp target/classes com.example.Hello"
+  ],
+  "compileTools": [
+    "execute_command",
+    "execute_command"
+  ],
+  "programOutput": "Hello PaiCLI",
+  "javaExit": 0,
+  "modifiedSource": "package com.example;\n\npublic class Hello {\n    public static void main(String[] args) {\n        System.out.println(\"Hello PaiCLI\");\n    }\n}\n",
+  "videoSeconds": 40.4,
+  "screenshots": {
+    "startup": "https://cdn.paicoding.com/stutymore/paiwarp-ch01-startup-20261110133010-04fae913.png",
+    "edit": "https://cdn.paicoding.com/stutymore/paiwarp-ch01-edit-20261110133011-7cfa1b85.png",
+    "compile": "https://cdn.paicoding.com/stutymore/paiwarp-ch01-compile-20261110133012-30495896.png"
+  },
+  "siteCopy": "/Users/itwanger/Documents/GitHub/toBeBetterJavaer/docs/src/sidebar/itwanger/paicli/build-agent-from-scratch.md",
+  "ended": "2026-11-10T13:30:13.180748+08:00"
+}

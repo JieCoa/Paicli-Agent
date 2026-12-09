@@ -1,0 +1,1340 @@
+[
+  {
+    "name": "paiwarp_open",
+    "arguments": {
+      "shell": "/bin/bash",
+      "title": "python-todo-acceptance",
+      "cols": 110,
+      "rows": 34,
+      "record": true
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 0,
+      "seq": 0,
+      "cursor": 0,
+      "paused": false,
+      "recording": false,
+      "recordStartedAt": null,
+      "screen": "\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": 0,
+      "lastExitRevision": 0,
+      "exitConfirmed": true,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 0,
+      "keyMap": [
+        "enter",
+        "return",
+        "tab",
+        "shift+tab",
+        "esc",
+        "escape",
+        "backspace",
+        "ctrl+c",
+        "ctrl+d",
+        "ctrl+l",
+        "ctrl+o",
+        "ctrl+z",
+        "delete",
+        "up",
+        "down",
+        "left",
+        "right",
+        "home",
+        "end",
+        "pageup",
+        "pagedown",
+        "space"
+      ]
+    }
+  },
+  {
+    "name": "paiwarp_wait",
+    "arguments": {
+      "for": "idle",
+      "quietMs": 800,
+      "timeoutMs": 15000
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 1,
+      "seq": 0,
+      "cursor": 201,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "output": "",
+      "truncated": false,
+      "lastExitCode": 0,
+      "lastExitRevision": 0,
+      "exitConfirmed": true,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 0,
+      "waitedFor": "idle",
+      "matched": false,
+      "timedOut": false,
+      "elapsedMs": 851
+    }
+  },
+  {
+    "name": "paiwarp_input",
+    "arguments": {
+      "seq": 0,
+      "mode": "line",
+      "text": "python3 todo.py todos.json"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 6,
+      "seq": 1,
+      "cursor": 288,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 0,
+      "input": {
+        "mode": "line",
+        "chars": 26
+      }
+    }
+  },
+  {
+    "name": "paiwarp_input",
+    "arguments": {
+      "mode": "line",
+      "seq": 1,
+      "text": "list"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 8,
+      "seq": 2,
+      "cursor": 305,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 0,
+      "input": {
+        "mode": "line",
+        "chars": 4
+      }
+    }
+  },
+  {
+    "name": "paiwarp_capture",
+    "arguments": {
+      "label": "01-start-empty",
+      "terminal": "t1"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 8,
+      "seq": 2,
+      "cursor": 305,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 1,
+      "capture": {
+        "id": 11,
+        "kind": "capture",
+        "path": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/01-start-empty.png",
+        "bytes": 46511,
+        "width": 1218,
+        "height": 804,
+        "screenWidth": 1192,
+        "screenHeight": 782,
+        "revision": 8,
+        "at": "2026-11-11T12:29:17+0800",
+        "captures": 1
+      }
+    }
+  },
+  {
+    "name": "paiwarp_read",
+    "arguments": {
+      "since": 0,
+      "terminal": "t1"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 8,
+      "seq": 2,
+      "cursor": 305,
+      "paused": true,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "output": "\r\nThe default interactive shell is now zsh.\r\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\r\nFor more details, please visit https://support.apple.com/kb/HT208050.\r\n\u001b[?1034hbash-3.2$ python3 todo.py todos.json\r\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\r\ntodo> list\r\n（空）\r\ntodo> ",
+      "truncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 1
+    }
+  },
+  {
+    "name": "paiwarp_wait",
+    "arguments": {
+      "for": "idle",
+      "quietMs": 1500,
+      "timeoutMs": 20000,
+      "terminal": "t1"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 8,
+      "seq": 2,
+      "cursor": 305,
+      "paused": true,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "output": "",
+      "truncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 1,
+      "waitedFor": "idle",
+      "matched": false,
+      "timedOut": false,
+      "elapsedMs": 1522
+    }
+  },
+  {
+    "name": "paiwarp_read",
+    "arguments": {
+      "since": 305,
+      "terminal": "t1"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 10,
+      "seq": 3,
+      "cursor": 322,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "output": "list\r\n（空）\r\ntodo> ",
+      "truncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 1
+    }
+  },
+  {
+    "name": "paiwarp_input",
+    "arguments": {
+      "mode": "paste",
+      "seq": 3,
+      "termin": "t1",
+      "text": "add 买咖啡\nadd review pull request"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 12,
+      "seq": 4,
+      "cursor": 370,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 1,
+      "input": {
+        "mode": "paste",
+        "chars": 31
+      }
+    }
+  },
+  {
+    "name": "paiwarp_input",
+    "arguments": {
+      "key": "enter",
+      "mode": "key",
+      "seq": 4,
+      "terminal": "t1"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 14,
+      "seq": 5,
+      "cursor": 388,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 1,
+      "input": {
+        "mode": "key",
+        "chars": 0
+      }
+    }
+  },
+  {
+    "name": "paiwarp_input",
+    "arguments": {
+      "mode": "line",
+      "seq": 5,
+      "terminal": "t1",
+      "text": "done 1"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 16,
+      "seq": 6,
+      "cursor": 411,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> done 1\n完成第 1 项\ntodo> \n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 1,
+      "input": {
+        "mode": "line",
+        "chars": 6
+      }
+    }
+  },
+  {
+    "name": "paiwarp_input",
+    "arguments": {
+      "mode": "line",
+      "seq": 6,
+      "terminal": "t1",
+      "text": "list"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 18,
+      "seq": 7,
+      "cursor": 463,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> done 1\n完成第 1 项\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> \n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 1,
+      "input": {
+        "mode": "line",
+        "chars": 4
+      }
+    }
+  },
+  {
+    "name": "paiwarp_capture",
+    "arguments": {
+      "label": "02-two-tasks-done1",
+      "terminal": "t1"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 18,
+      "seq": 7,
+      "cursor": 463,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> done 1\n完成第 1 项\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> \n\n\n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 2,
+      "capture": {
+        "id": 31,
+        "kind": "capture",
+        "path": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/02-two-tasks-done1.png",
+        "bytes": 74334,
+        "width": 1218,
+        "height": 804,
+        "screenWidth": 1192,
+        "screenHeight": 782,
+        "revision": 18,
+        "at": "2026-11-11T12:31:24+0800",
+        "captures": 2
+      }
+    }
+  },
+  {
+    "name": "paiwarp_input",
+    "arguments": {
+      "mode": "line",
+      "seq": 7,
+      "terminal": "t1",
+      "text": "done 99"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 20,
+      "seq": 8,
+      "cursor": 486,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> done 1\n完成第 1 项\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> done 99\n没有这个编号\ntodo> \n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 2,
+      "input": {
+        "mode": "line",
+        "chars": 7
+      }
+    }
+  },
+  {
+    "name": "paiwarp_capture",
+    "arguments": {
+      "label": "03-invalid-done99",
+      "terminal": "t1"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 20,
+      "seq": 8,
+      "cursor": 486,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> done 1\n完成第 1 项\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> done 99\n没有这个编号\ntodo> \n\n\n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 3,
+      "capture": {
+        "id": 33,
+        "kind": "capture",
+        "path": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/03-invalid-done99.png",
+        "bytes": 79440,
+        "width": 1218,
+        "height": 804,
+        "screenWidth": 1192,
+        "screenHeight": 782,
+        "revision": 20,
+        "at": "2026-11-11T12:31:29+0800",
+        "captures": 3
+      }
+    }
+  },
+  {
+    "name": "paiwarp_input",
+    "arguments": {
+      "mode": "line",
+      "seq": 8,
+      "terminal": "t1",
+      "text": "quit"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 23,
+      "seq": 9,
+      "cursor": 524,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> done 1\n完成第 1 项\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> done 99\n没有这个编号\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ \n\n\n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": 0,
+      "lastExitRevision": 23,
+      "exitConfirmed": true,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 3,
+      "input": {
+        "mode": "line",
+        "chars": 4
+      }
+    }
+  },
+  {
+    "name": "paiwarp_input",
+    "arguments": {
+      "mode": "line",
+      "seq": 9,
+      "terminal": "t1",
+      "text": "python3 todo.py todos.json"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 28,
+      "seq": 10,
+      "cursor": 611,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> done 1\n完成第 1 项\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> done 99\n没有这个编号\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> \n\n\n\n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 3,
+      "input": {
+        "mode": "line",
+        "chars": 26
+      }
+    }
+  },
+  {
+    "name": "paiwarp_input",
+    "arguments": {
+      "mode": "line",
+      "seq": 10,
+      "terminal": "t1",
+      "text": "list"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 30,
+      "seq": 11,
+      "cursor": 663,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> done 1\n完成第 1 项\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> done 99\n没有这个编号\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> \n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 3,
+      "input": {
+        "mode": "line",
+        "chars": 4
+      }
+    }
+  },
+  {
+    "name": "paiwarp_capture",
+    "arguments": {
+      "label": "04-restart-persistence",
+      "terminal": "t1"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 30,
+      "seq": 11,
+      "cursor": 663,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> done 1\n完成第 1 项\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> done 99\n没有这个编号\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> \n\n\n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": null,
+      "lastExitRevision": null,
+      "exitConfirmed": false,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 4,
+      "capture": {
+        "id": 37,
+        "kind": "capture",
+        "path": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/04-restart-persistence.png",
+        "bytes": 107669,
+        "width": 1218,
+        "height": 804,
+        "screenWidth": 1192,
+        "screenHeight": 782,
+        "revision": 30,
+        "at": "2026-11-11T12:31:37+0800",
+        "captures": 4
+      }
+    }
+  },
+  {
+    "name": "paiwarp_input",
+    "arguments": {
+      "mode": "line",
+      "seq": 11,
+      "terminal": "t1",
+      "text": "quit"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 33,
+      "seq": 12,
+      "cursor": 701,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "\nThe default interactive shell is now zsh.\nTo update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> done 1\n完成第 1 项\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> done 99\n没有这个编号\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ \n\n\n",
+      "screenTruncated": false,
+      "lastExitCode": 0,
+      "lastExitRevision": 33,
+      "exitConfirmed": true,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 4,
+      "input": {
+        "mode": "line",
+        "chars": 4
+      }
+    }
+  },
+  {
+    "name": "paiwarp_input",
+    "arguments": {
+      "mode": "line",
+      "seq": 12,
+      "terminal": "t1",
+      "text": "python3 -c 'import json; d=json.load(open(\"todos.json\")); items=[(i[\"text\"], i[\"done\"]) for i in d]; assert items == [(\"买咖啡\", True), (\"review pull request\", False)], items; assert len(d)==2; print(\"JSON OK\", items)'; echo \"check_exit=$?\""
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 65,
+      "seq": 13,
+      "cursor": 1025,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "To update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> done 1\n完成第 1 项\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> done 99\n没有这个编号\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ python3 -c 'import json; d=json.load(open(\"todos.json\")); items=[(i[\"text\"], i[\"done\"]) for i in d];\n assert items == [(\"买咖啡\", True), (\"review pull request\", False)], items; assert len(d)==2; print(\"JSON OK\",\n items)'; echo \"check_exit=$?\"\nJSON OK [('买咖啡', True), ('review pull request', False)]\ncheck_exit=0\nbash-3.2$ ",
+      "screenTruncated": false,
+      "lastExitCode": 0,
+      "lastExitRevision": 65,
+      "exitConfirmed": true,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 4,
+      "input": {
+        "mode": "line",
+        "chars": 237
+      }
+    }
+  },
+  {
+    "name": "paiwarp_capture",
+    "arguments": {
+      "label": "05-json-verified",
+      "terminal": "t1"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "running",
+      "revision": 65,
+      "seq": 13,
+      "cursor": 1025,
+      "paused": false,
+      "recording": true,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "To update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> done 1\n完成第 1 项\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> done 99\n没有这个编号\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ python3 -c 'import json; d=json.load(open(\"todos.json\")); items=[(i[\"text\"], i[\"done\"]) for i in d];\n assert items == [(\"买咖啡\", True), (\"review pull request\", False)], items; assert len(d)==2; print(\"JSON OK\",\n items)'; echo \"check_exit=$?\"\nJSON OK [('买咖啡', True), ('review pull request', False)]\ncheck_exit=0\nbash-3.2$ ",
+      "screenTruncated": false,
+      "lastExitCode": 0,
+      "lastExitRevision": 65,
+      "exitConfirmed": true,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": null,
+      "verified": false,
+      "runtimeExitCode": null,
+      "checks": 0,
+      "assets": 5,
+      "capture": {
+        "id": 40,
+        "kind": "capture",
+        "path": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/05-json-verified.png",
+        "bytes": 148155,
+        "width": 1218,
+        "height": 804,
+        "screenWidth": 1192,
+        "screenHeight": 782,
+        "revision": 65,
+        "at": "2026-11-11T12:31:47+0800",
+        "captures": 5
+      }
+    }
+  },
+  {
+    "name": "paiwarp_verify",
+    "arguments": {
+      "note": "ACCEPTANCE 实测：交互完成后核对 todos.json 内容与最近命令退出码",
+      "terminal": "t1",
+      "checks": [
+        {
+          "id": "todos-exists",
+          "kind": "file_exists",
+          "path": "todos.json"
+        },
+        {
+          "id": "todos-sha256",
+          "kind": "file_sha256",
+          "path": "todos.json",
+          "sha256": "1464eb325fcb3f1ce31e7915744cf41f5ea2ac36ce2a1a34df3a7bfc233e524f"
+        },
+        {
+          "id": "text-cn",
+          "kind": "file_contains",
+          "path": "todos.json",
+          "text": "买咖啡"
+        },
+        {
+          "id": "text-en",
+          "kind": "file_contains",
+          "path": "todos.json",
+          "text": "review pull request"
+        },
+        {
+          "id": "done1-true",
+          "kind": "file_matches",
+          "path": "todos.json",
+          "pattern": "\"done\": true"
+        },
+        {
+          "id": "done2-false",
+          "kind": "file_matches",
+          "path": "todos.json",
+          "pattern": "\"done\": false"
+        },
+        {
+          "id": "quit-exit-0",
+          "kind": "last_exit_code",
+          "expect": 0
+        }
+      ]
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "at": "2026-11-11T04:31:50.927Z",
+      "note": "ACCEPTANCE 实测：交互完成后核对 todos.json 内容与最近命令退出码",
+      "verdict": "passed",
+      "results": [
+        {
+          "id": "todos-exists",
+          "kind": "file_exists",
+          "verdict": "passed",
+          "detail": "todos.json 存在，116 字节"
+        },
+        {
+          "id": "todos-sha256",
+          "kind": "file_sha256",
+          "verdict": "passed",
+          "detail": "1464eb325fcb3f1ce31e7915744cf41f5ea2ac36ce2a1a34df3a7bfc233e524f"
+        },
+        {
+          "id": "text-cn",
+          "kind": "file_contains",
+          "verdict": "passed",
+          "detail": "出现 1 次"
+        },
+        {
+          "id": "text-en",
+          "kind": "file_contains",
+          "verdict": "passed",
+          "detail": "出现 1 次"
+        },
+        {
+          "id": "done1-true",
+          "kind": "file_matches",
+          "verdict": "passed",
+          "detail": "匹配"
+        },
+        {
+          "id": "done2-false",
+          "kind": "file_matches",
+          "verdict": "passed",
+          "detail": "匹配"
+        },
+        {
+          "id": "quit-exit-0",
+          "kind": "last_exit_code",
+          "verdict": "passed",
+          "detail": "lastExitCode=0 revision=65"
+        }
+      ],
+      "summary": {
+        "passed": 7,
+        "failed": 0,
+        "unverified": 0
+      },
+      "limitation": "终端回显只能说明按键被显示；通过项只来自文件内容、退出码或程序自身写出的结果。"
+    }
+  },
+  {
+    "name": "paiwarp_replace_images",
+    "arguments": {
+      "file": "sample-tutorial.md",
+      "replacements": [
+        {
+          "expect": 1,
+          "from": "https://placehold.co/1200x800/png?text=step-1",
+          "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/02-two-tasks-done1.png"
+        },
+        {
+          "expect": 1,
+          "from": "https://placehold.co/1200x800/png?text=step-2",
+          "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/05-json-verified.png"
+        }
+      ]
+    },
+    "result": {
+      "file": "sample-tutorial.md",
+      "applied": false,
+      "replacements": [
+        {
+          "from": "https://placehold.co/1200x800/png?text=step-1",
+          "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/02-two-tasks-done1.png",
+          "count": 1,
+          "offsets": [
+            845
+          ]
+        },
+        {
+          "from": "https://placehold.co/1200x800/png?text=step-2",
+          "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/05-json-verified.png",
+          "count": 1,
+          "offsets": [
+            1062
+          ]
+        }
+      ],
+      "bytesChanged": 2,
+      "before": {
+        "sha256": "f17cafa7d3e5737ffc685e12f7a6744b33a382b4fa2ded3d34bb0928b65840ef",
+        "bytes": 1183,
+        "mode": 384
+      },
+      "after": {
+        "sha256": "d996ee6f45e233044ffeccae9c0615a8629263a0f1fafb5a38f44b8b62889187",
+        "bytes": 1259
+      },
+      "note": "仅生成方案，未写入；用户确认后带 sha256 以 apply=true 再次调用"
+    }
+  },
+  {
+    "name": "paiwarp_replace_images",
+    "arguments": {
+      "apply": true,
+      "file": "sample-tutorial.md",
+      "replacements": [
+        {
+          "expect": 1,
+          "from": "https://placehold.co/1200x800/png?text=step-1",
+          "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/02-two-tasks-done1.png"
+        },
+        {
+          "expect": 1,
+          "from": "https://placehold.co/1200x800/png?text=step-2",
+          "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/05-json-verified.png"
+        }
+      ],
+      "sha256": "f17cafa7d3e5737ffc685e12f7a6744b33a382b4fa2ded3d34bb0928b65840ef"
+    },
+    "result": {
+      "file": "sample-tutorial.md",
+      "applied": true,
+      "replacements": [
+        {
+          "from": "https://placehold.co/1200x800/png?text=step-1",
+          "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/02-two-tasks-done1.png",
+          "count": 1,
+          "offsets": [
+            845
+          ]
+        },
+        {
+          "from": "https://placehold.co/1200x800/png?text=step-2",
+          "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/05-json-verified.png",
+          "count": 1,
+          "offsets": [
+            1062
+          ]
+        }
+      ],
+      "bytesChanged": 2,
+      "before": {
+        "sha256": "f17cafa7d3e5737ffc685e12f7a6744b33a382b4fa2ded3d34bb0928b65840ef",
+        "bytes": 1183,
+        "mode": 384
+      },
+      "after": {
+        "sha256": "d996ee6f45e233044ffeccae9c0615a8629263a0f1fafb5a38f44b8b62889187",
+        "bytes": 1259
+      }
+    }
+  },
+  {
+    "name": "paiwarp_record",
+    "arguments": {
+      "action": "stop",
+      "terminal": "t1"
+    },
+    "result": {
+      "terminal": "t1",
+      "recording": false,
+      "id": 42,
+      "kind": "record",
+      "state": "stopped",
+      "seconds": 191.28,
+      "webm": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/video/88204108a641e66cdcafa7183bae7bfb.webm",
+      "mp4": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/video/88204108a641e66cdcafa7183bae7bfb.mp4",
+      "decoded": true,
+      "bytes": 1713215
+    }
+  },
+  {
+    "name": "paiwarp_close",
+    "arguments": {
+      "terminal": "t1"
+    },
+    "result": {
+      "terminal": "t1",
+      "run": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579",
+      "workspace": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo",
+      "shell": "/bin/bash",
+      "cols": 110,
+      "rows": 34,
+      "viewWidth": 1218,
+      "viewHeight": 804,
+      "screenWidth": 1192,
+      "screenHeight": 782,
+      "title": "python-todo-acceptance",
+      "status": "closed",
+      "revision": 65,
+      "seq": 13,
+      "cursor": 1025,
+      "paused": false,
+      "recording": false,
+      "recordStartedAt": 1794371348.781478,
+      "screen": "To update your account to use zsh, please run `chsh -s /bin/zsh`.\nFor more details, please visit https://support.apple.com/kb/HT208050.\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> done 1\n完成第 1 项\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> done 99\n没有这个编号\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ python3 -c 'import json; d=json.load(open(\"todos.json\")); items=[(i[\"text\"], i[\"done\"]) for i in d];\n assert items == [(\"买咖啡\", True), (\"review pull request\", False)], items; assert len(d)==2; print(\"JSON OK\",\n items)'; echo \"check_exit=$?\"\nJSON OK [('买咖啡', True), ('review pull request', False)]\ncheck_exit=0\nbash-3.2$ ",
+      "screenTruncated": false,
+      "lastExitCode": 0,
+      "lastExitRevision": 65,
+      "exitConfirmed": true,
+      "exitTracking": "bash-prompt",
+      "pid": 64660,
+      "exitCode": -1,
+      "verified": true,
+      "runtimeExitCode": 0,
+      "checks": 7,
+      "assets": [
+        {
+          "kind": "screenshot",
+          "path": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/01-start-empty.png",
+          "at": "2026-11-11T12:29:17+0800"
+        },
+        {
+          "kind": "screenshot",
+          "path": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/02-two-tasks-done1.png",
+          "at": "2026-11-11T12:31:24+0800"
+        },
+        {
+          "kind": "screenshot",
+          "path": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/03-invalid-done99.png",
+          "at": "2026-11-11T12:31:29+0800"
+        },
+        {
+          "kind": "screenshot",
+          "path": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/04-restart-persistence.png",
+          "at": "2026-11-11T12:31:37+0800"
+        },
+        {
+          "kind": "screenshot",
+          "path": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/05-json-verified.png",
+          "at": "2026-11-11T12:31:47+0800"
+        },
+        {
+          "kind": "video",
+          "path": ".paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/video/88204108a641e66cdcafa7183bae7bfb.mp4",
+          "seconds": 191.28
+        }
+      ],
+      "warnings": [],
+      "signal": 1
+    }
+  }
+]

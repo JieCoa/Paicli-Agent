@@ -1,0 +1,10 @@
+桌面实测发现通用版素材页错误，请在创造模式修复插件（不要修改 PaiCLI 或任何既有教程）。
+
+实际在会话 session-cf9eb8fa-8a96-4f44-8858-d587984f94ee 打开第三章终端 t2，已生成 8 张 PNG 与完整 MP4，但关闭后素材页显示“本次运行还没有截图或录像”。
+检查发现 lib/terminal_host.py state 里的 run 仅为 assets.name，例如 2026-11-11T04-04-15-845Z-dd7de3fc；client.js 将其当工作区相对目录直接 list(run + '/screenshots')。真实目录是 .paiwarp/runs/<id>，因此列表为空。运行目录允许自定义，不能简单拼死 .paiwarp/runs；请统一协议让运行器、宿主、持久状态和界面都使用真实工作区相对路径。兼容本次已关闭的旧状态，使现有第三章素材也可展示（可从 index/run manifest 可靠定位，不要伪造状态或文件）。
+
+素材页还要随新增截图/录像更新，切换终端时清掉旧预览，读取目录失败应展示实际错误而不是假报“没有素材”；没有 ffmpeg 时的 WebM 也应能列出和按正确 MIME 播放。当前客户端只筛 png/mp4，请一并修正。
+
+另把界面“交回后 Agent 用新的 revision 继续”改为“交回后 Agent 可以继续操作”，不要在产品界面放错误的内部变量名。
+
+按官方目录列表返回结构核对前端。完成针对性验证后重打包并把解包产物更新到 /Users/itwanger/Documents/GitHub/paiwarp-dsh-release/package（这是本任务刚创建的独立安装目录，不是其他项目）。保留 .tgz 在 cases/paiwarp-general/dist。不要再跑整个章节，不修改或覆盖已保存的实测素材。完成后由我刷新桌面，验证第三章素材页和独立 Python 项目。

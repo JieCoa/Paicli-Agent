@@ -1,0 +1,35 @@
+{
+  "desktopSession": "session-1080ea23-479d-4cda-a59d-714c9e5d7211",
+  "inputs": [
+    {
+      "sequence": 27,
+      "step": 1,
+      "tool": "paiwarp_terminal_input",
+      "text": "mvn clean package"
+    },
+    {
+      "sequence": 33,
+      "step": 2,
+      "tool": "paiwarp_terminal_input",
+      "text": "java -Duser.home=\"$PAIWARP_SESSION_HOME\" -jar target/paicli-1.0-SNAPSHOT.jar"
+    },
+    {
+      "sequence": 39,
+      "step": 3,
+      "tool": "paiwarp_terminal_input",
+      "text": "读取 demo/src/main/java/com/example/Hello.java，把输出改成 Hello PaiCLI"
+    },
+    {
+      "sequence": 45,
+      "step": 4,
+      "tool": "paiwarp_terminal_input",
+      "text": "进入 demo 目录，编译并运行 Hello.java"
+    },
+    {
+      "sequence": 51,
+      "step": 5,
+      "tool": "paiwarp_terminal_input",
+      "text": "/exit"
+    }
+  ]
+}

@@ -1,0 +1,19 @@
+{
+  "version": 1,
+  "workspace": "/Users/itwanger/Documents/GitHub/paicli",
+  "updatedAt": "2026-11-11T04:21:26.762Z",
+  "terminals": []
+}  {
+      "terminal": "t1",
+      "title": "paicli-memory-ch3",
+      "run": ".paiwarp/runs/2026-11-11T04-03-09-933Z-348576e0",
+      "status": "exited",
+      "closed": true,
+      "paused": false,
+      "recording": false,
+      "startedAt": "2026-11-11T04:03:09.934Z",
+      "checks": 0,
+      "assets": 2
+    }
+  ]
+}

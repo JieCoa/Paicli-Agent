@@ -1,0 +1,13 @@
+{
+  "requests": 46,
+  "responses": 46,
+  "recallRoles": [
+    "system",
+    "user"
+  ],
+  "recallHasMemory": true,
+  "onlyImagesChanged": true,
+  "officialArticleSHA256": "53a63718aed711ae2f0305421030fbbe37d3613aea08cf31561b4b5e0cc71452",
+  "conflictProtection": "failed",
+  "videoDecodeExit": 0
+}

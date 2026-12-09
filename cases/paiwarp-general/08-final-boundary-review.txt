@@ -1,0 +1,2 @@
+独立小测试补充：图片库已拒绝正文、普通链接和正常 fenced code，但仍错误接受两个假图片：1) ```md\n```not-a-close\n![a](old.png)\n```\n，代码围栏只有纯围栏加空白才能关闭；2) <!--\n![a](old.png)\n-->\n，HTML 注释里的内容不是图片。请修正并把这些负例，以及前面要求的 symlink/预览后修改测试真正加入测试文件（目前 replace-images.test.mjs 仍只有原来5项且 apply 未带摘要）。
+另外：Python 宿主 close 事件没有提供真实 shell 状态时，不能把 Python 进程退出码直接当作 shell exitCode；fallback 应为 null，加独立 runtimeExitCode 并报告未验证。取消测试目前 assert(closed.status===closed || closed.error) 接受任意错误，这不能证明清理成功，要核对实际已启动 PID 的退出。独立图片写回动作在非完全权限模式也必须遵守 Harness 审批，别只在 open 时检查。

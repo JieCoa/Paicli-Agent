@@ -1,0 +1,1 @@
+实际桌面已安装并启用创造版。标准模式首个工具报错：tool "paiwarp_creator_run_chapter_two" returned invalid output: "value" must be an object。本机终端已由我停止。请直接修复 host.js 两个工具：nextScreen 和 finishEntry 返回 JSON.stringify 字符串，所以两处 output.schema 都声明 type:string、render 返回该字符串；补一条能发现这个不一致的自检。顺便把这次只用 DeepSeek 的运行环境缩窄成明确的 DEEPSEEK_API_KEY/DEEPSEEK_BASE_URL/DEEPSEEK_MODEL 名单，勿向子进程转发其他服务的 key。仅做以上修复并回报；标准模式和真实终端验收我来执行。

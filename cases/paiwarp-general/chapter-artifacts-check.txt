@@ -1,0 +1,5 @@
+运行目录：/Users/itwanger/Documents/GitHub/paicli/.paiwarp/runs/2026-11-11T04-04-15-845Z-dd7de3fc
+截图（PNG）：8 -> 01-memory-empty.png, 02-context-initial.png, 03-myapp-created.png, 04-save-memory.png, 05-clear.png, 06-recall-after-clear.png, 07-conflict-replaced-failure.png, 08-context-final.png
+录像：1 -> 5d2dc271fc5b72650c03862ad2cec9aa.mp4
+检查报告：failed，3 项
+PASS 素材存在，可由桌面素材页展示

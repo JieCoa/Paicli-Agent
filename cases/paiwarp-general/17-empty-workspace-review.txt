@@ -1,0 +1,1 @@
+最后一个界面小修正：新工作区没有任何终端时，workspaceFiles 读不存在的索引实际报错为 `no entry at "...index.json"`。当前 client.js 的 missingPath 只识别 not-found/not found/ENOENT/不存在，因而把正常空状态显示成“索引读取失败”。请只修复该不存在文件识别，保留真正损坏 JSON 的错误提示。不要改终端核心，不改任何文章。对改动跑针对性检查；重新 npm pack 到 cases/paiwarp-general/dist，并同步独立安装目录 /Users/itwanger/Documents/GitHub/paiwarp-dsh-release/package。无需重跑第三章或长测试，不重启桌面（Python 实测还在运行）。完成后给出实际修改与检查结果。

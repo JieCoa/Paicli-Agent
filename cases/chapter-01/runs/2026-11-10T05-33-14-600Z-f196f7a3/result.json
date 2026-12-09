@@ -1,0 +1,38 @@
+{
+  "chapter": 1,
+  "status": "passed",
+  "workspace": "/Users/itwanger/Documents/GitHub/paicli",
+  "run": "2026-11-10T05-33-14-600Z-f196f7a3",
+  "started": "2026-11-10T13:33:14.699577+08:00",
+  "article": "docs/articles/build-agent-from-scratch.md",
+  "tools": {
+    "mvn": "/Users/itwanger/.jenv/shims/mvn",
+    "java": "/Users/itwanger/.jenv/shims/java",
+    "ffmpeg": "/opt/homebrew/bin/ffmpeg"
+  },
+  "revision": "6c5548d0e49593d94f814cac6c5be7b6293116d4",
+  "shellPid": 89871,
+  "buildExit": 0,
+  "editTools": [
+    "read_file",
+    "edit_file",
+    "read_file"
+  ],
+  "commands": [
+    "cd demo && javac -d out src/main/java/com/example/Hello.java && java -cp out com.example.Hello"
+  ],
+  "compileTools": [
+    "execute_command"
+  ],
+  "programOutput": "Hello PaiCLI",
+  "javaExit": 0,
+  "modifiedSource": "package com.example;\n\npublic class Hello {\n    public static void main(String[] args) {\n        System.out.println(\"Hello PaiCLI\");\n    }\n}\n",
+  "videoSeconds": 44.32,
+  "screenshots": {
+    "startup": "https://cdn.paicoding.com/stutymore/paiwarp-ch01-startup-20261110133400-49b4a97f.png",
+    "edit": "https://cdn.paicoding.com/stutymore/paiwarp-ch01-edit-20261110133401-4754df5b.png",
+    "compile": "https://cdn.paicoding.com/stutymore/paiwarp-ch01-compile-20261110133402-4f150377.png"
+  },
+  "siteCopy": "/Users/itwanger/Documents/GitHub/toBeBetterJavaer/docs/src/sidebar/itwanger/paicli/build-agent-from-scratch.md",
+  "ended": "2026-11-10T13:34:02.986932+08:00"
+}

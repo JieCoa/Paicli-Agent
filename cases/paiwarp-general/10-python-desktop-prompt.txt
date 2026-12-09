@@ -1,0 +1,11 @@
+# 用通用 PaiWarp 实测普通 Python 项目
+
+这是与 PaiCLI 无关的独立项目。请用已安装的 paiwarp-dsh 通用工具在当前工作区逐步驱动 `python3 todo.py todos.json`，不使用其他终端工具代替交互，不写整段自动执行脚本。
+
+先读 README 和 todo.py，打开真实 Bash 终端并开始录像。启动 Python 程序，执行 `list` 确认初始为空。把 `add 买咖啡` 与 `add review pull request` 作为多行输入，随后 `done 1`、`list`。截图记录中文和两条任务。执行错误输入 `done 99`，检查程序报错且 JSON 文件没有变化。退出程序，重新启动，执行 `list` 证明文件持久化，再退出到 shell。
+
+使用文件内容和实际退出码验证：todos.json 必须正好包含两个对象，第一个 text 是“买咖啡”、done 为 true，第二个 text 是“review pull request”、done 为 false。不能只凭命令回显判成功。保留输入输出、至少三张截图、完整可解码录像、逐项报告。可以使用 Python 标准库检查 JSON，但不要用检查程序代替交互过程。
+
+再生成一个包含正文、代码块、普通链接和两张图片的 sample-tutorial.md，使用 paiwarp_replace_images 预览并应用两张实测图片替换；核对只改图片地址，其余字节不变。不要触碰其他项目的教程。
+
+完成后正常停止录屏并关闭本次终端，报告工作区、插件安装来源、每项真实结果和素材位置。不要提交或发布。

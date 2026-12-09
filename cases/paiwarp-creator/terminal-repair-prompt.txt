@@ -1,0 +1,1 @@
+修复后的工具已经能收发。第二次真实验收在四秒内报“buildExit=0，但 jarExists=false”。这是 shell 首次 PROMPT_COMMAND 写入的旧退出码先于 Maven 完成。请在 creator_chapter2.execute 开头先同时等到本机 Bash 初始提示符和非空 stamp，再删除初始 stamp、提交 Maven 并等待下一次 prompt 写回。顺带核对 wait_prompt 匹配实际 PaiCLI 输入行：左边 *，右端可能带 message / path 等提示，不能只认整行等于 *，也要有 idle/状态栏等旁证。确保 bracketed paste、修订计划等待用本次的新事件。只改插件 Python 与相应离线测试，不要主动实跑。

@@ -1,0 +1,142 @@
+{
+  "todosExact": true,
+  "todosSha256": "1464eb325fcb3f1ce31e7915744cf41f5ea2ac36ce2a1a34df3a7bfc233e524f",
+  "quitToolResults": [
+    {
+      "step": 25,
+      "lastExitCode": 0,
+      "lastExitRevision": 23,
+      "screen": "y todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n（空）\ntodo> list\n（空）\ntodo> add 买咖啡\nadd review pull request已添加第 1 项\ntodo> \n已添加第 2 项\ntodo> done 1\n完成第 1 项\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> done 99\n没有这个编号\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ \n\n\n\n\n\n\n\n\n\n"
+    },
+    {
+      "step": 29,
+      "lastExitCode": 0,
+      "lastExitRevision": 33,
+      "screen": "done 1\n完成第 1 项\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> done 99\n没有这个编号\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ python3 todo.py todos.json\nPaiWarp todo. 命令：add <内容> / list / done <编号> / quit\ntodo> list\n1. [x] 买咖啡\n2. [ ] review pull request\ntodo> quit\n保存到 todos.json，共 2 项\nbash-3.2$ \n\n\n"
+    }
+  ],
+  "video": "/Users/itwanger/Documents/GitHub/paiwarp-python-demo/.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/video/88204108a641e66cdcafa7183bae7bfb.mp4",
+  "probe": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1218,
+        "height": 804,
+        "nb_frames": "4782"
+      }
+    ],
+    "format": {
+      "duration": "191.280000"
+    }
+  },
+  "fullDecodeExitCode": 0,
+  "fullDecodeStderr": "",
+  "screenshots": 5,
+  "replaceCalls": [
+    {
+      "arguments": {
+        "file": "sample-tutorial.md",
+        "replacements": [
+          {
+            "expect": 1,
+            "from": "https://placehold.co/1200x800/png?text=step-1",
+            "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/02-two-tasks-done1.png"
+          },
+          {
+            "expect": 1,
+            "from": "https://placehold.co/1200x800/png?text=step-2",
+            "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/05-json-verified.png"
+          }
+        ]
+      },
+      "result": {
+        "file": "sample-tutorial.md",
+        "applied": false,
+        "replacements": [
+          {
+            "from": "https://placehold.co/1200x800/png?text=step-1",
+            "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/02-two-tasks-done1.png",
+            "count": 1,
+            "offsets": [
+              845
+            ]
+          },
+          {
+            "from": "https://placehold.co/1200x800/png?text=step-2",
+            "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/05-json-verified.png",
+            "count": 1,
+            "offsets": [
+              1062
+            ]
+          }
+        ],
+        "bytesChanged": 2,
+        "before": {
+          "sha256": "f17cafa7d3e5737ffc685e12f7a6744b33a382b4fa2ded3d34bb0928b65840ef",
+          "bytes": 1183,
+          "mode": 384
+        },
+        "after": {
+          "sha256": "d996ee6f45e233044ffeccae9c0615a8629263a0f1fafb5a38f44b8b62889187",
+          "bytes": 1259
+        },
+        "note": "仅生成方案，未写入；用户确认后带 sha256 以 apply=true 再次调用"
+      }
+    },
+    {
+      "arguments": {
+        "apply": true,
+        "file": "sample-tutorial.md",
+        "replacements": [
+          {
+            "expect": 1,
+            "from": "https://placehold.co/1200x800/png?text=step-1",
+            "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/02-two-tasks-done1.png"
+          },
+          {
+            "expect": 1,
+            "from": "https://placehold.co/1200x800/png?text=step-2",
+            "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/05-json-verified.png"
+          }
+        ],
+        "sha256": "f17cafa7d3e5737ffc685e12f7a6744b33a382b4fa2ded3d34bb0928b65840ef"
+      },
+      "result": {
+        "file": "sample-tutorial.md",
+        "applied": true,
+        "replacements": [
+          {
+            "from": "https://placehold.co/1200x800/png?text=step-1",
+            "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/02-two-tasks-done1.png",
+            "count": 1,
+            "offsets": [
+              845
+            ]
+          },
+          {
+            "from": "https://placehold.co/1200x800/png?text=step-2",
+            "to": "./.paiwarp/runs/2026-11-11T04-29-08-048Z-cd46c579/screenshots/05-json-verified.png",
+            "count": 1,
+            "offsets": [
+              1062
+            ]
+          }
+        ],
+        "bytesChanged": 2,
+        "before": {
+          "sha256": "f17cafa7d3e5737ffc685e12f7a6744b33a382b4fa2ded3d34bb0928b65840ef",
+          "bytes": 1183,
+          "mode": 384
+        },
+        "after": {
+          "sha256": "d996ee6f45e233044ffeccae9c0615a8629263a0f1fafb5a38f44b8b62889187",
+          "bytes": 1259
+        }
+      }
+    }
+  ],
+  "originalContentFound": true,
+  "imageOnlyByteIdentical": true
+}

@@ -1,0 +1,48 @@
+# 2026-11-11 PaiWarp 0.2.0 素材页修复后验证
+
+## doctor（本次）
+结论：可以运行
+
+## 默认测试（本次；不依赖任何章节素材）
+# tests 16
+# pass 16
+# fail 0
+
+## 可选：第三章已保存素材（本次，显式传运行目录，只读）
+运行目录：/Users/itwanger/Documents/GitHub/paicli/.paiwarp/runs/2026-11-11T04-04-15-845Z-dd7de3fc
+截图（PNG）：8 -> 01-memory-empty.png, 02-context-initial.png, 03-myapp-created.png, 04-save-memory.png, 05-clear.png, 06-recall-after-clear.png, 07-conflict-replaced-failure.png, 08-context-final.png
+录像：1 -> 5d2dc271fc5b72650c03862ad2cec9aa.mp4
+检查报告：failed，3 项
+PASS 素材存在，可由桌面素材页展示
+
+（该运行目录是此前第三章实测留下的，本次只读核对，没有重跑、没有改动。检查报告里的 failed 是那次实验本身的结论，不是这次界面修复的结论。）
+
+## 之前已通过、本次未重复
+- 真实 PTY：输入、粘贴、文件字节、PNG、MP4 解码、连续退出码、SIGTERM 清理、200×60 大终端不裁切（12:16 通过）。
+- 干净环境示例：空 HOME、最小 PATH、与插件目录无关的工作区，没有 Codex（12:16 通过）。
+- npm pack：25 个文件；解包后 doctor、真实 PTY、干净环境示例全部通过（12:16 通过）。之后只有 CONTRIBUTING 文档变更，已重新打包并核对文件清单。
+
+## 发布包与独立安装目录（本次）
+- tgz：cases/paiwarp-general/dist/paiwarp-dsh-0.2.0.tgz，25 个文件，634479 字节。
+- 独立安装目录：/Users/itwanger/Documents/GitHub/paiwarp-dsh-release/package。
+- client.js 哈希一致：c20b1a7520b0612e93bd897dcb49cfe7fb9ba66750dbae3c445d8709cd2092d9
+- host.js 哈希一致：0747a9d3ea4a3aec71a714ca16b23402a69fb4b1d12dcf51a50c3d7ec7725c6c
+- CONTRIBUTING.md 哈希一致：211ebf35681624c0027af578a116bdd70ed8a404ef3f65b3e83af719519043ed
+
+## 2026-11-11 索引持久化修复（本次；未重复长测试）
+- `node --test tests/index-store.test.mjs`：并发写同一 index 后仍是完整 JSON，无临时文件残留，1 项通过。
+- `node --test tests/host_integration.test.mjs`：4 项通过，其中新增“两个终端关闭 → 执行 owner disposers → 重启后开第三个终端”：索引合法、两个旧 run 仍在、编号从 t3 继续；再故意写坏索引后重启，自动从 manifest 恢复为 t1..t4 并标 recovered。
+- 现有第三章索引已从 `.paiwarp/runs/*/run.json` 与 `t1.json`/`t2.json` 重建，校验记录见 `index-recovery.txt`；只改 index.json，没有触碰事件日志、截图、录像和检查结论。
+- 未重复真实 PTY、干净环境、npm pack 长测试；相关结论沿用本文件前面的记录。
+
+## 发布包与独立安装目录（本次）
+- tgz：cases/paiwarp-general/dist/paiwarp-dsh-0.2.0.tgz，26 个文件，641942 字节，包含 lib/index-store.js。
+- 独立安装目录：/Users/itwanger/Documents/GitHub/paiwarp-dsh-release/package。
+- client.js 哈希一致：60afead8ffa8344c2b7af3cf99909eec2b66be129226b5e6fe33362c2639a11c
+- host.js 哈希一致：9d60defc23f8c0e8f747c3c7f80f04b8bdc190153f8648641b5faa89b2d7d2ea
+- lib/index-store.js 哈希一致：28044caea7904af2c7650744e11d081fdc511f4a7b17c0f7b9912e61d11a734e
+
+## 2026-11-11 空工作区空状态修正（本次）
+- client.js 的 missingPath 增加 `no entry at`：新工作区没有 index.json 时按正常空状态显示；真正损坏的 JSON 仍显示“索引读取失败”。
+- 检查：`node --check client.js` 通过；直接从 client.js 源码提取 missingPath 断言，5 个样本通过（3 个缺失场景、2 个真实错误场景）；未重跑第三章或长测试。
+- 包：26 个文件，641954 字节；独立安装目录已同步；client.js 哈希 140f164beb524ccc9091e5db2792b14c9328cd7008f340083082db8176f7dd5d 两处一致。

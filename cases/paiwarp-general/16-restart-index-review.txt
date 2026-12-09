@@ -1,0 +1,13 @@
+重启后再次桌面验收仍失败，原因已精确定位，请完成这个持久化修复再结束。
+
+第三章右侧面板显示“还没有终端”。实际 .paiwarp/live/296a964c8b54d1efc2dea5e4c70379b9/index.json 已损坏：开头 terminals: [] 的 JSON 后面还残留旧 t1 条目，JSON.parse 失败。
+
+host.js 的 owner effect 会 state.terminals.delete(id) 然后异步 writeIndex。两个终端结束/应用退出时会并发 writeFile 到同一路径，既丢掉关闭终端目录，又发生并发截断写入。普通 paiwarp_close 保留资产不够，宿主退出和 agent ctx disposal 也必须保留。
+
+请把 index/run.json 持久化改为每文件串行、临时文件+原子 rename，关闭过程最终状态写完再完成资源清理。持久记录与活进程分开：会话结束只关闭进程，不抹去素材索引；重启后打开新终端要保留旧记录且 id 不冲突。至少加一个真实注册器集成测试，两个终端关闭再执行 owner disposers，验证 index 是合法 JSON 且两个 run 都仍可找到；新一次 apply 后开第三个终端时不覆盖旧编号。
+
+当前损坏索引可以从这个 live 目录 t1.json/t2.json 和对应 .paiwarp/runs/*/run.json 的真实 manifest 重建（它们仍完整），要校验终端编号和run编号对应并标明是恢复。只修复索引，不改事件日志、截图、录像、检查结论。旧记录必须仅提供查看，不伪造已退出进程仍可输入。
+
+同时修复客户端：索引存在但 JSON 损坏时不能静默当“没有终端”，应显示读取错误。
+
+把修复同步到源码、发布包与独立安装目录，针对这次持久化改动运行必要测试，不再重复整套长PTY/打包测试。最后由我重启桌面验收素材页并跑Python项目。

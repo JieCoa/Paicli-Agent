@@ -1,0 +1,4 @@
+请在当前 paicli 工作区用 DeepSeek Harness 创造模式实际制作本地桌面插件，目录 plugins/paiwarp-creator，包名 paiwarp-dsh-creator，显示名 PaiWarp 创造版。请直接生成文件并做离线自检。读者只安装 Harness，不能依赖 Codex、~/.codex 或已有 PaiWarp 的安装状态。
+实现第一章实跑：标准模式用户说“用 PaiWarp 创造版复跑第一章”后，Agent 通过你注册的 creator 专属工具打开真实本机终端，逐行键入构建命令、启动 jar、两条教程提问和 /exit。用本机 PaiCLI 真改 Hello.java、编译并核对 Hello PaiCLI、退出码；保存三张不同阶段的真实终端截图、可播放 MP4 和运行报告。桌面显示实况或可点击的结果预览。
+请独立编写插件清单、配置和带 creator 独有工具名的宿主入口。可以复用仓库公开的 PTY、xterm 显示和第一章验证源码，列出复用了哪些文件。不要调用旧插件工具或读取旧运行产物。桌面权限沿用 Harness 的完全权限或单次审批。
+为让普通读者无云存储账号也能复现，请把本轮素材和第一章 Markdown 的演示副本放在 cases/paiwarp-creator/runs/ 的新目录，仅在副本中把三处旧截图地址替换为本地新图，相对链接可打开；保留正文及原教程。不要打印密钥，不改现有插件或其他文件，不自动提交。完成后告诉我本地安装目录、工具名和一句验收提示词，安装和桌面实跑由我来做。

@@ -1,0 +1,20 @@
+{
+  "publishedAt": "2026-11-11T13:29:32.833234+08:00",
+  "repository": "https://github.com/itwanger/paiwarp-dsh",
+  "visibility": "public",
+  "release": "https://github.com/itwanger/paiwarp-dsh/releases/tag/v0.2.0",
+  "prerelease": true,
+  "license": "MIT",
+  "commit": "9cb3dede755a30788e6518b721417f1ae93a823f",
+  "localCheckout": "/Users/itwanger/Documents/GitHub/paiwarp-dsh",
+  "tests": {
+    "npm test": "18 passed",
+    "npm run test:pack": "independent unpacked doctor, real PTY, PNG, MP4 decode, clean HOME demo passed"
+  },
+  "releasePackageSha256": "b19d3923628e59be294c7af67d897cf6633e94ac9e7773b8ef0aa071611faccf",
+  "runtimeChanges": false,
+  "publishedContent": "standalone plugin, docs, reusable examples, tests, vendor licenses, one reviewed terminal image",
+  "excluded": "private runs, credentials, transcripts, recordings, archived chapter-specific code",
+  "npmPublished": false,
+  "parentPaicliRepositoryCommittedOrPushed": false
+}

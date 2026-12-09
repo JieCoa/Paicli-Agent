@@ -1,0 +1,13 @@
+{
+  "date": "2026-11-11",
+  "desktopVersion": "0.2.2-rc.1",
+  "creatorSession": "session-6ef9f0c4-99b6-4c91-ac80-2b01308f1eef",
+  "implementation": "DeepSeek Harness creator mode",
+  "reviewAndDesktopOperation": "Codex",
+  "licenseChoice": "MIT",
+  "publication": "not requested; no commit, push or package publication",
+  "tutorial": "docs/articles/paiwarp-general-desktop.md",
+  "chapter3Session": "session-cf9eb8fa-8a96-4f44-8858-d587984f94ee",
+  "installedFrom": "/Users/itwanger/Documents/GitHub/paiwarp-dsh-release/package",
+  "pythonSession": "session-4a2f1cce-dca5-46ce-963e-b8c063c229a4"
+}

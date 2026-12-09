@@ -1,0 +1,13 @@
+# Python 桌面验收的补充输入（实际发送）
+
+## 安装来源确认
+Installation source is already verified: /Users/itwanger/Documents/GitHub/paiwarp-dsh-release/package (paiwarp-dsh 0.2.0). Please avoid recursive profile scans and proceed with ACCEPTANCE.md using the generic tools.
+
+## 接管验证
+操作人点击“接管键盘”，在终端输入 list 并回车。Agent 的下一条写入被拒绝并询问是否恢复；操作人点击“交回 Agent”，再选择“已交回键盘，继续”提交。没有手工添加或修改待办数据。
+
+## 保存报告与核对退出码
+Please save your final acceptance report as REPORT.md in this workspace. Correct one factual detail: run.json currently has runtimeExitCode:null, so do not state that field is 0. Distinguish the two Python command exits (0), the shell close SIGHUP (-1), and the runner status. Preserve this run; do not rerun. Verify owned processes have exited, record that check, then finish.
+
+## 独立核对后的报告勘误
+REPORT.md 中两次 Python quit 的 lastExitRevision 实际为 23、33；65 属于后续 JSON 检查命令。run.json 没有 status 字段，而不是包含 status:null。已依据原始工具记录修正文档，不改运行记录。

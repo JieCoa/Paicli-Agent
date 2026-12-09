@@ -1,0 +1,45 @@
+# 2026-11-11 损坏索引恢复记录
+
+损坏文件备份：/tmp/paiwarp-index-corrupt-20261111.json（仅本机临时目录）
+恢复来源：.paiwarp/runs/*/run.json 与 live 目录 t1.json/t2.json，逐项校验 terminal 与 run 对应
+恢复后：
+{
+    "version": 1,
+    "workspace": "/Users/itwanger/Documents/GitHub/paicli",
+    "updatedAt": "2026-11-11T04:23:43.524Z",
+    "recovered": true,
+    "recoveredAt": "2026-11-11T04:23:43.525Z",
+    "terminals": [
+        {
+            "terminal": "t1",
+            "title": "paicli-memory-ch3",
+            "run": ".paiwarp/runs/2026-11-11T04-03-09-933Z-348576e0",
+            "status": "exited",
+            "closed": true,
+            "paused": false,
+            "recording": false,
+            "startedAt": "2026-11-11T04:03:09.934Z",
+            "checks": 0,
+            "assets": 2,
+            "recovered": true
+        },
+        {
+            "terminal": "t2",
+            "title": "paicli-memory-bash",
+            "run": ".paiwarp/runs/2026-11-11T04-04-15-845Z-dd7de3fc",
+            "status": "exited",
+            "closed": true,
+            "paused": false,
+            "recording": false,
+            "startedAt": "2026-11-11T04:04:15.845Z",
+            "checks": 3,
+            "assets": 9,
+            "recovered": true
+        }
+    ]
+}
+
+未改动：events.jsonl、screenshots、video、checks.json、t1.json、t2.json
+恢复校验：
+- t1 run=.paiwarp/runs/2026-11-11T04-03-09-933Z-348576e0 截图=1 录像=1 状态=exited closed=True
+- t2 run=.paiwarp/runs/2026-11-11T04-04-15-845Z-dd7de3fc 截图=8 录像=1 状态=exited closed=True

@@ -1,0 +1,6 @@
+# Real local runs and certificates are evidence, not distributable source.
+chapter-three-memory-*/
+artifacts/
+dist/
+screenshots/
+processes-before.txt

@@ -1,0 +1,36 @@
+{
+  "chapter": 1,
+  "status": "passed",
+  "workspace": "/Users/itwanger/Documents/GitHub/paicli",
+  "run": "2026-11-10T05-25-08-858Z-e774f797",
+  "started": "2026-11-10T13:25:08.975790+08:00",
+  "article": "docs/articles/build-agent-from-scratch.md",
+  "tools": {
+    "mvn": "/Users/itwanger/.jenv/shims/mvn",
+    "java": "/Users/itwanger/.jenv/shims/java",
+    "ffmpeg": "/opt/homebrew/bin/ffmpeg"
+  },
+  "revision": "6c5548d0e49593d94f814cac6c5be7b6293116d4",
+  "shellPid": 81670,
+  "buildExit": 0,
+  "editTools": [
+    "read_file",
+    "edit_file",
+    "read_file",
+    "list_dir",
+    "execute_command"
+  ],
+  "compileTools": [
+    "execute_command"
+  ],
+  "programOutput": "Hello PaiCLI",
+  "javaExit": 0,
+  "modifiedSource": "package com.example;\n\npublic class Hello {\n    public static void main(String[] args) {\n        System.out.println(\"Hello PaiCLI\");\n    }\n}\n",
+  "videoSeconds": 37.0,
+  "screenshots": {
+    "startup": "https://cdn.paicoding.com/stutymore/paiwarp-ch01-startup-20261110132547-cf0a27cb.png",
+    "edit": "https://cdn.paicoding.com/stutymore/paiwarp-ch01-edit-20261110132548-69b054f8.png",
+    "compile": "https://cdn.paicoding.com/stutymore/paiwarp-ch01-compile-20261110132548-f6f7f459.png"
+  },
+  "ended": "2026-11-10T13:25:49.613783+08:00"
+}

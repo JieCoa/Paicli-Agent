@@ -1,0 +1,37 @@
+{
+  "copy": "build-agent-p2-plan-execute.md",
+  "source": "docs/articles/build-agent-p2-plan-execute.md",
+  "imageOnly": true,
+  "screenshots": [
+    [
+      "p2-01-serial-plan.png",
+      "583013dbcf4742ac5deaa7654711805ff13913725b99ffe6a5b9f5b170a6dea5"
+    ],
+    [
+      "p2-02-parallel-plan.png",
+      "171de4964f1a6fb39a39682ccc761eba444733f4c377d47c9ecec5a9b5ef0f4b"
+    ],
+    [
+      "p2-03-revised-plan.png",
+      "cf18a01c53072886549e2b473f76c2c129ee06f18a17d4fec2f2fa812781c5ec"
+    ],
+    [
+      "p2-04-plan-mode-task.png",
+      "b88eb744d95b2c91623c20fb71c6c598a6ef0e1448ad168082eed44c5e0851fc"
+    ]
+  ],
+  "video": {
+    "programs": [],
+    "stream_groups": [],
+    "streams": [
+      {
+        "codec_name": "h264",
+        "width": 1160,
+        "height": 872
+      }
+    ],
+    "format": {
+      "duration": "194.120000"
+    }
+  }
+}

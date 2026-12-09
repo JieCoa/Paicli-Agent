@@ -1,0 +1,140 @@
+{
+  "tgz": "cases/paiwarp-general/dist/paiwarp-dsh-0.2.0.tgz",
+  "sha256": "cf91bc7e1806e7567dcd1345a40505d4393e9e35a0ff7e65fc8dcbd4ab3db8eb",
+  "compressedBytes": 169706,
+  "unpackedBytes": 641954,
+  "fileCount": 26,
+  "sourceReleasePackageIdentical": true,
+  "files": [
+    {
+      "file": "LICENSE",
+      "bytes": 1080,
+      "sha256": "9436b9c0461e19615b3667c28a1a6b18c69b8e68ff78f3bf62424a2f7d5218c1"
+    },
+    {
+      "file": "vendor/xterm/LICENSE",
+      "bytes": 1261,
+      "sha256": "b569f629d00f2626a8100df2a1798210535621e42164dfd426a6fe5aac7b0ccd"
+    },
+    {
+      "file": "vendor/xterm/xterm.css",
+      "bytes": 7112,
+      "sha256": "854a7c0fb70e8b1a083c16797ab827299fb18744f5ad34f227b48337e33293c6"
+    },
+    {
+      "file": "terminal.html",
+      "bytes": 280,
+      "sha256": "459cd2e4fdc58cd4d99d036ee53bc16ea432b79185f3c60e33c41ac990ad7115"
+    },
+    {
+      "file": "client.js",
+      "bytes": 16071,
+      "sha256": "140f164beb524ccc9091e5db2792b14c9328cd7008f340083082db8176f7dd5d"
+    },
+    {
+      "file": "host.js",
+      "bytes": 49876,
+      "sha256": "9d60defc23f8c0e8f747c3c7f80f04b8bdc190153f8648641b5faa89b2d7d2ea"
+    },
+    {
+      "file": "lib/index-store.js",
+      "bytes": 4054,
+      "sha256": "28044caea7904af2c7650744e11d081fdc511f4a7b17c0f7b9912e61d11a734e"
+    },
+    {
+      "file": "lib/replace-images.js",
+      "bytes": 9296,
+      "sha256": "5f1dc9e183a864821011d45bca940e761dfbf94d1f8b6add72109e0d748d39f7"
+    },
+    {
+      "file": "vendor/xterm/xterm.js",
+      "bytes": 488663,
+      "sha256": "14903579ff54664cd72f8e8699e6961a6272c21863ec1c3b118cdc8af5d4a972"
+    },
+    {
+      "file": "locale/en.json",
+      "bytes": 158,
+      "sha256": "eaea17aa1899469b40dae66401ec9d1b669795d4434a890bd4cdc8a02928f2c5"
+    },
+    {
+      "file": "package.json",
+      "bytes": 1308,
+      "sha256": "0d64ba9fb26ffe9d7654170f2578e86f99e56836398501bf72f0c0b283584561"
+    },
+    {
+      "file": "locale/zh.json",
+      "bytes": 154,
+      "sha256": "b2e253ab2dcf9b4fb0cd1567db2853a002096c2f49e94ca7eca1a5be68271680"
+    },
+    {
+      "file": "examples/python-cli/case.md",
+      "bytes": 2073,
+      "sha256": "2b9168111a1a027054788d97ec074b4dc6ef1003a322379599fbe6e0aed66f7a"
+    },
+    {
+      "file": "examples/paicli/chapter-01.md",
+      "bytes": 2117,
+      "sha256": "47806af4f6c6c2a755a7feb395846156f56946ad6d398259654d3a0cefde7aa8"
+    },
+    {
+      "file": "examples/paicli/chapter-02.md",
+      "bytes": 2053,
+      "sha256": "e7d2c079c16b9d56358ba9d8ae3056c59edcce9969109df7659a9bf3c6bd458a"
+    },
+    {
+      "file": "examples/paicli/chapter-03.md",
+      "bytes": 2813,
+      "sha256": "dc7ac9672db760b03123596dd96e2e9e7d0d66f6c2d508ee14fb174bb2ed9d98"
+    },
+    {
+      "file": "CONTRIBUTING.md",
+      "bytes": 2584,
+      "sha256": "211ebf35681624c0027af578a116bdd70ed8a404ef3f65b3e83af719519043ed"
+    },
+    {
+      "file": "docs/interface.md",
+      "bytes": 7247,
+      "sha256": "ca7af05706502bfb12aee378f1acf2cbcd258591ee6202886e1896c653d9a3be"
+    },
+    {
+      "file": "examples/README.md",
+      "bytes": 1536,
+      "sha256": "cec0524c578926a59f00819c0cafddcb6435a38c780ffa3b867970e7732f5c03"
+    },
+    {
+      "file": "README.md",
+      "bytes": 5854,
+      "sha256": "aa6732f88bbad3f637dc2f5fdd048b317a446579ebf33d8bce392c95edf6aa96"
+    },
+    {
+      "file": "THIRD-PARTY-NOTICES.md",
+      "bytes": 2152,
+      "sha256": "d211bffb16b441c0cee289cf2405510d26de5200e46f3dd52453e81c3549a083"
+    },
+    {
+      "file": "lib/doctor.py",
+      "bytes": 4353,
+      "sha256": "8e75456fa9486d8779a8defc80f7c31a2abc6581012fa74f742b25be9612019e"
+    },
+    {
+      "file": "lib/terminal_host.py",
+      "bytes": 27422,
+      "sha256": "e28f1573231e391fc238d1f0c9eba044c7157b40565216707f9f8d5e94cf5ded"
+    },
+    {
+      "file": "examples/python-cli/todo.py",
+      "bytes": 1783,
+      "sha256": "4a3417ae3cf15264c4387b1a85717633a5691e0f73b709ae2d3161398b67dd5d"
+    },
+    {
+      "file": "icon.svg",
+      "bytes": 602,
+      "sha256": "5304c3b10aac73448074376b8bfca33d7aed15dee0be433add91a82a85360de1"
+    },
+    {
+      "file": "cordis.patch.yml",
+      "bytes": 52,
+      "sha256": "70927e46cec38f0d40aaa7658adf2e5283815f2da6850055496b207ced308ecc"
+    }
+  ]
+}

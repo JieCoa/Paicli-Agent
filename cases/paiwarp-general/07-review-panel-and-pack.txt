@@ -1,0 +1,2 @@
+桌面多终端控制有实际目标错误：client.js 点击终端只 setPicked，但 act(pause/resume/stop/line/key/shot) 没带 terminal，host 命令也总 pick(agent) 当前活动终端。这样显示 t1 时可能停止或输入 t2。请让每个手工动作显式携带当前显示的 terminal，服务端检查归属，补两终端交叉验证；已经关闭的终端可看素材但禁用输入。素材页在终端关闭后仍能看到录像和截图，不要从索引里消失。
+打包与清理检查：只打包通用运行文件，旧 run.py/chapter.py/terminal.py 不要作为入口或隐含依赖，可明确归档；包内不能有运行产物、私人路径或 .env。为当前仓库追加 /.paiwarp/ 的 ignore，保留已有内容。提供与插件安装位置不同的新工作区 demo，干净 HOME/PATH 环境下验证运行不找 Codex。

@@ -1,0 +1,1 @@
+For reliable shell exit codes use a new paiwarp_open with shell /bin/bash (the default zsh does not track lastExitCode). Preserve the build terminal evidence. Record through normal exit, and do not count interactive command echoes as verification.
